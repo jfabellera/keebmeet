@@ -1,3 +1,4 @@
+import { KeebMeetLogo } from '@/components/KeebMeetLogo';
 import { ModeToggle } from '@/components/mode-toggle';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
@@ -83,11 +84,12 @@ const Nav = ({ sidebar, onOpen }: NavbarProps): ReactNode => {
       <span
         role="button"
         tabIndex={0}
-        className="text-primary cursor-pointer text-3xl font-bold tracking-tight"
+        className="text-primary flex cursor-pointer items-center gap-2 text-3xl font-bold tracking-tight"
         onClick={() => {
           void navigate('/');
         }}
       >
+        <KeebMeetLogo className="h-8" />
         KeebMeet
       </span>
       <div className="ml-auto flex items-center gap-2">
