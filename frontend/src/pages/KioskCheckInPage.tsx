@@ -292,7 +292,7 @@ const KioskCheckInPage = (): ReactNode => {
         ) : null}
       </div>
       <footer className="text-primary flex shrink-0 items-center justify-center gap-1.5 pb-6 text-xl font-bold tracking-tight">
-        <KeebMeetLogo className="h-5" />
+        <KeebMeetLogo className="h-[0.7em]" />
         KeebMeet
       </footer>
 

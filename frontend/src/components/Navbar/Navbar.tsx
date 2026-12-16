@@ -89,7 +89,7 @@ const Nav = ({ sidebar, onOpen }: NavbarProps): ReactNode => {
           void navigate('/');
         }}
       >
-        <KeebMeetLogo className="h-8" />
+        <KeebMeetLogo className="h-[0.7em]" />
         KeebMeet
       </span>
       <div className="ml-auto flex items-center gap-2">
