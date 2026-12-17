@@ -2,14 +2,14 @@ import logoUrl from '@/assets/keebmeet-logo.png';
 import { cn } from '@/lib/utils';
 
 /**
- * The KeebMeet "KM" mark. Rendered as a CSS mask over the PNG so it uses the
- * darker red-orange in light mode and the brighter one in dark mode.
+ * The KeebMeet "KM" mark. Rendered as a CSS mask over the PNG so it takes the
+ * theme's primary color, which matches the logo in light and dark mode.
  */
 export const KeebMeetLogo = ({ className }: { className?: string }) => (
   <span
     aria-hidden
     className={cn(
-      'inline-block aspect-[366/314] shrink-0 bg-[#C0361B] dark:bg-[#E35336]',
+      'bg-primary inline-block aspect-[366/314] shrink-0',
       className
     )}
     style={{

@@ -7,7 +7,7 @@
  */
 export const emailTheme = {
   colors: {
-    primary: '#c96442', // --primary
+    primary: '#c0361b', // --primary
     'primary-foreground': '#ffffff', // --primary-foreground
     background: '#faf9f5', // --background
     foreground: '#3d3929', // --foreground

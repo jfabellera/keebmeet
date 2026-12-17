@@ -73,7 +73,7 @@ const stripeFonts = [
 const stripeAppearance = (dark: boolean): Appearance => ({
   theme: dark ? 'night' : 'stripe',
   variables: {
-    colorPrimary: dark ? '#d97757' : '#c96442',
+    colorPrimary: dark ? '#e35336' : '#c0361b',
     colorBackground: dark ? '#262624' : '#faf9f5',
     colorText: dark ? '#f1f1ef' : '#3d3929',
     colorTextSecondary: dark ? '#b7b5a9' : '#6e6d68',
