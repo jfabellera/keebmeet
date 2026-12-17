@@ -1,3 +1,4 @@
+import { KeebMeetLogo } from '@/components/KeebMeetLogo';
 import { AttendeeSearchInput } from '@/components/shared/AttendeeSearchInput';
 import QrScanner from '@/components/shared/QrScanner';
 import { Button } from '@/components/ui/button';
@@ -290,7 +291,8 @@ const KioskCheckInPage = (): ReactNode => {
           </Button>
         ) : null}
       </div>
-      <footer className="text-primary shrink-0 pb-6 text-center text-xl font-bold tracking-tight">
+      <footer className="text-primary flex shrink-0 items-center justify-center gap-1.5 pb-6 text-xl font-bold tracking-tight">
+        <KeebMeetLogo className="h-[0.7em]" />
         KeebMeet
       </footer>
 
